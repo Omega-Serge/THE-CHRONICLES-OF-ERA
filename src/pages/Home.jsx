@@ -5,7 +5,7 @@ import { eras } from "../data/eras";
 function Home({ setPage, setEra }) {
   const quickLinks = [
     { title: "Draw", text: "Start a new canvas", icon: Pencil, page: "studio" },
-    { title: "Listen", text: "Pick your soundtrack", icon: Music, page: "eras" },
+    { title: "Listen", text: "Pick your soundtrack", icon: Music, page: "listen" },
     { title: "Explore eras", text: "Find a new aesthetic", icon: Image, page: "eras" },
   ];
 

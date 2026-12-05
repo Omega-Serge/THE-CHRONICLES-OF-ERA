@@ -3,6 +3,8 @@ import Login from "./pages/Login";
 import Home from "./pages/Home";
 import Draw from "./pages/Draw";
 import Eras from "./pages/Eras";
+import Listen from "./pages/Listen";
+import EraDetail from "./pages/EraDetail";
 import Studio from "./pages/Studio";
 import SavedArt from "./pages/SavedArt";
 import Settings from "./pages/Settings";
@@ -14,6 +16,7 @@ const titles = {
   home: "Drawing · Listen · Feel",
   draw: "Choose a path",
   eras: "Taylor Swift eras",
+  listen: "Listen",
   saved: "Saved art",
   settings: "Settings",
 };
@@ -52,6 +55,10 @@ function App() {
     return <Login dark={dark} setDark={setDark} onLogin={handleLogin} />;
   }
 
+  if (page === "era") {
+    return <EraDetail era={era} setPage={setPage} />;
+  }
+
   if (page === "studio") {
     return (
       <Studio
@@ -78,6 +85,7 @@ function App() {
       {page === "home" && <Home setPage={setPage} setEra={setEra} />}
       {page === "draw" && <Draw setPage={setPage} />}
       {page === "eras" && <Eras era={era} setEra={setEra} setPage={setPage} />}
+      {page === "listen" && <Listen era={era} setEra={setEra} setPage={setPage} />}
       {page === "saved" && (
         <SavedArt savedArt={savedArt} setSavedArt={setSavedArt} setPage={setPage} />
       )}

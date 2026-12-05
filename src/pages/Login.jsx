@@ -27,9 +27,9 @@ function Login({ dark, setDark, onLogin }) {
     <div className="flex min-h-screen flex-col md:flex-row">
       <div className="relative m-4 flex min-h-80 flex-1 flex-col justify-end overflow-hidden rounded-xl border border-line bg-card p-8 md:m-6">
         <img
-          src={loginImage}
-          alt="login"
-          className="absolute inset-0 h-full w-full object-cover"
+        src={loginImage}
+        alt="login"
+        className="absolute left-1/2 top-[40%] h-[450px] w-[900px] -translate-x-1/2 -translate-y-1/2 object-cover"
         />
         <div className="relative">
           <p className="text-xs font-bold tracking-widest text-muted">DRAWING · LISTEN · FEEL</p>

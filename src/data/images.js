@@ -1,3 +1,3 @@
-export const logo = "/images/logo.svg";
-export const homeImage = "/images/home.svg";
-export const loginImage = "/images/login.svg";
+export const logo = "/images/logo.png";
+export const homeImage = "/images/home.png";
+export const loginImage = "/images/login.png";

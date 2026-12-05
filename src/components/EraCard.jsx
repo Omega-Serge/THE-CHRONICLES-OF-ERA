@@ -7,10 +7,10 @@ function EraCard({ era, active, onClick }) {
       }`}
     >
       <div
-        className="flex h-28 items-center justify-center rounded-xl md:h-32"
+        className="h-28 overflow-hidden rounded-xl md:h-40"
         style={{ backgroundColor: era.color }}
       >
-        <img src={era.image} alt={era.name} className="h-16 w-16 object-contain" />
+        <img src={era.image} alt={era.name} className="h-full w-full object-cover" />
       </div>
       <h3 className="mt-3 px-1 font-serif text-sm font-bold">{era.name}</h3>
       <p className="px-1 pb-1 text-xs text-muted">Draw in this era</p>
