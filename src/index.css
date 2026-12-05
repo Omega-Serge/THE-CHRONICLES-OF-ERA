@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #faf7f2;
+  --card: #ffffff;
+  --text: #1a1714;
+  --muted: #7a7068;
+  --line: #e3dcd2;
+}
+
+.dark {
+  --bg: #161412;
+  --card: #201e1c;
+  --text: #f5efe6;
+  --muted: #9a9088;
+  --line: #33302c;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "DM Sans", sans-serif;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+}
